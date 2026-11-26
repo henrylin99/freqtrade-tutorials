@@ -3,3 +3,4 @@
 *.pyc
 docs/zh/strategies/
 site/
+.wrangler/
