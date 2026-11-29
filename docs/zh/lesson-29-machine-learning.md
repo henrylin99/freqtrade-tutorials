@@ -1,6 +1,6 @@
 # 第 29 课：机器学习与策略优化
 
-> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=V_Z1BAv1bFY) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+> 📺 **视频教程**：[YouTube](https://www.youtube.com/watch?v=V_Z1BAv1bFY) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
 
 **⏱ 课时**：2.5 小时
 **🎯 学习目标**：学习使用机器学习辅助策略开发和参数优化

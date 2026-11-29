@@ -1,6 +1,6 @@
 # 第 24.3 课：币安合约交易操作详解
 
-> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=zNwtCBelZ_E) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+> 📺 **视频教程**：[YouTube](https://www.youtube.com/watch?v=zNwtCBelZ_E) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
 
 **⏱ 课时**：2.5 小时
 **🎯 学习目标**：掌握币安合约交易的API操作，学会安全地进行杠杆交易

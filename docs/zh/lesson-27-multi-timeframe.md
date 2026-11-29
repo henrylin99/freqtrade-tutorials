@@ -1,6 +1,6 @@
 # 第 27 课：多时间框架策略
 
-> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=72bL-Yhkfjc) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+> 📺 **视频教程**：[YouTube](https://www.youtube.com/watch?v=72bL-Yhkfjc) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
 
 **⏱ 课时**：2 小时
 **🎯 学习目标**：学会开发多周期确认策略，提高信号质量和稳定性

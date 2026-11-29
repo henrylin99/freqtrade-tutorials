@@ -1,6 +1,6 @@
 # 第 21 课：交易所 API 配置
 
-> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=-SMU0apmZ9w) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+> 📺 **视频教程**：[YouTube](https://www.youtube.com/watch?v=-SMU0apmZ9w) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
 
 **⏱ 课时**：1.5 小时
 **🎯 学习目标**：学会安全配置交易所 API，为实盘交易做好准备

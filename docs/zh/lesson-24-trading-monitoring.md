@@ -1,6 +1,6 @@
 # 第 24 课：交易监控与调整
 
-> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=e_kUcmLyTxA) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+> 📺 **视频教程**：[YouTube](https://www.youtube.com/watch?v=e_kUcmLyTxA) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
 
 **⏱ 课时**：1.5 小时
 **🎯 学习目标**：掌握日常交易监控的最佳实践，学会适时调整而非过度干预
