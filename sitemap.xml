@@ -1,0 +1,807 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://freqtrade.chcc.blog/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-01-introduction/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-01-introduction/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-01-introduction/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-02-environment-setup/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-02-environment-setup/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-02-environment-setup/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-03-core-concepts/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-03-core-concepts/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-03-core-concepts/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-04-data-management/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-04-data-management/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-04-data-management/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-05-first-backtest/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-05-first-backtest/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-05-first-backtest/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-06-strategy-performance/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-06-strategy-performance/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-06-strategy-performance/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-07-multi-timeframe/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-07-multi-timeframe/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-07-multi-timeframe/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-08-strategy-comparison/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-08-strategy-comparison/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-08-strategy-comparison/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-09-timerange-testing/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-09-timerange-testing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-09-timerange-testing/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-10-pair-selection/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-10-pair-selection/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-10-pair-selection/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-11-hyperopt-basics/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-11-hyperopt-basics/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-11-hyperopt-basics/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-12-advanced-analysis/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-12-advanced-analysis/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-12-advanced-analysis/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-13-scoring-system/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-13-scoring-system/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-13-scoring-system/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-14-risk-management/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-14-risk-management/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-14-risk-management/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-15-portfolio-strategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-15-portfolio-strategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-15-portfolio-strategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-16-realtime-signals/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-16-realtime-signals/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-16-realtime-signals/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-17-telegram-setup/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-17-telegram-setup/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-17-telegram-setup/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-18-webui-api/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-18-webui-api/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-18-webui-api/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-19-visualization/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-19-visualization/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-19-visualization/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-20-dry-run-validation/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-20-dry-run-validation/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-20-dry-run-validation/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-21-exchange-api/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-21-exchange-api/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-21-exchange-api/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-22-pre-live-checklist/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-22-pre-live-checklist/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-22-pre-live-checklist/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-23-small-capital-live/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-23-small-capital-live/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-23-small-capital-live/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-24-1-order-placement/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-24-1-order-placement/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-24-1-order-placement/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-24-2-stop-loss-operations/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-24-2-stop-loss-operations/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-24-2-stop-loss-operations/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-24-3-futures-trading/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-24-3-futures-trading/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-24-3-futures-trading/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-24-4-leverage-trading/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-24-4-leverage-trading/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-24-4-leverage-trading/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-24-trading-monitoring/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-24-trading-monitoring/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-24-trading-monitoring/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-25-risk-management/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-25-risk-management/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-25-risk-management/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-26-custom-strategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-26-custom-strategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-26-custom-strategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-27-multi-timeframe/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-27-multi-timeframe/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-27-multi-timeframe/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-28-grid-hft/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-28-grid-hft/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-28-grid-hft/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-29-1-freqai-deep-dive/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-29-1-freqai-deep-dive/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-29-1-freqai-deep-dive/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-29-2-advanced-ml-strategies/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-29-2-advanced-ml-strategies/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-29-2-advanced-ml-strategies/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-29-machine-learning-enhanced/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-29-machine-learning-enhanced/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-29-machine-learning-enhanced/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-29-machine-learning/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-29-machine-learning/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-29-machine-learning/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/lesson-30-conclusion/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-30-conclusion/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-30-conclusion/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/ADXMomentumStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/ADXMomentumStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/ADXMomentumStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/ADXTrendStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/ADXTrendStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/ADXTrendStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/BreakoutTrendStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/BreakoutTrendStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/BreakoutTrendStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/CryptoBreakoutStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/CryptoBreakoutStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/CryptoBreakoutStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/GridTradingStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/GridTradingStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/GridTradingStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/HyperliquidMomentumStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/HyperliquidMomentumStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/HyperliquidMomentumStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/MeanReversionStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/MeanReversionStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/MeanReversionStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/MomentumTrendStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/MomentumTrendStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/MomentumTrendStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/MovingAverageCrossStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/MovingAverageCrossStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/MovingAverageCrossStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/MultiTimeframeTrendStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/MultiTimeframeTrendStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/MultiTimeframeTrendStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/StockBollingerRSIStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/StockBollingerRSIStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/StockBollingerRSIStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/StockScreeningStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/StockScreeningStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/StockScreeningStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/Strategy001/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/Strategy001/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/Strategy001/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/Strategy002/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/Strategy002/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/Strategy002/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/Strategy003/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/Strategy003/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/Strategy003/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/Strategy004/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/Strategy004/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/Strategy004/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/Strategy005/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/Strategy005/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/Strategy005/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/strategies/sample_strategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/sample_strategy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/sample_strategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-01-introduction/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-01-introduction/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-01-introduction/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-02-environment-setup/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-02-environment-setup/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-02-environment-setup/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-03-core-concepts/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-03-core-concepts/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-03-core-concepts/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-04-data-management/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-04-data-management/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-04-data-management/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-05-first-backtest/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-05-first-backtest/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-05-first-backtest/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-06-strategy-performance/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-06-strategy-performance/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-06-strategy-performance/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-07-multi-timeframe/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-07-multi-timeframe/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-07-multi-timeframe/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-08-strategy-comparison/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-08-strategy-comparison/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-08-strategy-comparison/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-09-timerange-testing/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-09-timerange-testing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-09-timerange-testing/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-10-pair-selection/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-10-pair-selection/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-10-pair-selection/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-11-hyperopt-basics/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-11-hyperopt-basics/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-11-hyperopt-basics/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-12-advanced-analysis/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-12-advanced-analysis/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-12-advanced-analysis/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-13-scoring-system/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-13-scoring-system/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-13-scoring-system/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-14-risk-management/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-14-risk-management/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-14-risk-management/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-15-portfolio-strategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-15-portfolio-strategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-15-portfolio-strategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-16-realtime-signals/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-16-realtime-signals/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-16-realtime-signals/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-17-telegram-setup/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-17-telegram-setup/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-17-telegram-setup/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-18-webui-api/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-18-webui-api/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-18-webui-api/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-19-visualization/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-19-visualization/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-19-visualization/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-20-dry-run-validation/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-20-dry-run-validation/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-20-dry-run-validation/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-21-exchange-api/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-21-exchange-api/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-21-exchange-api/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-22-pre-live-checklist/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-22-pre-live-checklist/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-22-pre-live-checklist/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-23-small-capital-live/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-23-small-capital-live/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-23-small-capital-live/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-24-1-order-placement/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-24-1-order-placement/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-24-1-order-placement/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-24-2-stop-loss-operations/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-24-2-stop-loss-operations/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-24-2-stop-loss-operations/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-24-3-futures-trading/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-24-3-futures-trading/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-24-3-futures-trading/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-24-4-leverage-trading/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-24-4-leverage-trading/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-24-4-leverage-trading/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-24-trading-monitoring/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-24-trading-monitoring/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-24-trading-monitoring/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-25-risk-management/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-25-risk-management/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-25-risk-management/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-26-custom-strategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-26-custom-strategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-26-custom-strategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-27-multi-timeframe/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-27-multi-timeframe/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-27-multi-timeframe/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-28-grid-hft/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-28-grid-hft/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-28-grid-hft/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-29-machine-learning-expanded/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-29-machine-learning-expanded/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-29-machine-learning/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-29-machine-learning/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-29-machine-learning/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-30-conclusion/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-30-conclusion/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-30-conclusion/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-29-1-freqai-deep-dive/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-29-1-freqai-deep-dive/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-29-1-freqai-deep-dive/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-29-2-advanced-ml-strategies/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-29-2-advanced-ml-strategies/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-29-2-advanced-ml-strategies/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/lesson-29-machine-learning-enhanced/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/lesson-29-machine-learning-enhanced/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/lesson-29-machine-learning-enhanced/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/ADXMomentumStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/ADXMomentumStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/ADXMomentumStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/ADXTrendStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/ADXTrendStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/ADXTrendStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/BreakoutTrendStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/BreakoutTrendStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/BreakoutTrendStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/CryptoBreakoutStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/CryptoBreakoutStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/CryptoBreakoutStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/GridTradingStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/GridTradingStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/GridTradingStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/HyperliquidMomentumStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/HyperliquidMomentumStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/HyperliquidMomentumStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/MeanReversionStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/MeanReversionStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/MeanReversionStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/MomentumTrendStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/MomentumTrendStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/MomentumTrendStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/MovingAverageCrossStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/MovingAverageCrossStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/MovingAverageCrossStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/MultiTimeframeTrendStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/MultiTimeframeTrendStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/MultiTimeframeTrendStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/StockBollingerRSIStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/StockBollingerRSIStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/StockBollingerRSIStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/StockScreeningStrategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/StockScreeningStrategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/StockScreeningStrategy/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/Strategy001/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/Strategy001/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/Strategy001/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/Strategy002/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/Strategy002/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/Strategy002/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/Strategy003/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/Strategy003/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/Strategy003/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/Strategy004/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/Strategy004/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/Strategy004/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/Strategy005/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/Strategy005/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/Strategy005/"/>
+    </url>
+    <url>
+        <loc>https://freqtrade.chcc.blog/en/strategies/sample_strategy/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://freqtrade.chcc.blog/en/strategies/sample_strategy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://freqtrade.chcc.blog/strategies/sample_strategy/"/>
+    </url>
+</urlset>
