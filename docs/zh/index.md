@@ -9,6 +9,11 @@ title: 主页
 
 从零开始学习 Freqtrade 量化交易的完整教程——覆盖环境搭建、数据管理、回测、参数优化、风险管理，直到小资金实盘。
 
+## 📺 视频教程与交流
+
+- **完整视频教程播放地址** [YouTube 播放列表 →](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+- **Telegram 交流群** [点击加入 →](https://t.me/+wJtNerQIbWw1MzE1)
+
 ## 🚀 从这里开始
 
 | 我要… | 直接点这里 |
@@ -21,11 +26,6 @@ title: 主页
 | 准备实盘 | **[第 22 课：实盘前检查清单 →](lesson-22-pre-live-checklist/)** |
 
 > 📖 **全部 30 课在左侧目录**，由浅入深，可按顺序读也可按需跳读。
-
-## 📺 视频教程与交流
-
-- **完整视频教程播放地址** [YouTube 播放列表 →](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
-- **Telegram 交流群** [点击加入 →](https://t.me/+wJtNerQIbWw1MzE1)
 
 ## 学习路径
 

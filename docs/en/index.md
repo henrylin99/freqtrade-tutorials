@@ -9,6 +9,11 @@ title: Freqtrade Practical Tutorials
 
 A complete tutorial series for learning Freqtrade quant trading from scratch — environment setup, data management, backtesting, hyperopt, risk management, up to small-capital live trading.
 
+## 📺 Video Tutorials & Community
+
+- **Complete video tutorial playlist** [YouTube Playlist →](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+- **Telegram discussion group** [Join here →](https://t.me/+wJtNerQIbWw1MzE1)
+
 ## 🚀 Start Here
 
 | I want to… | Go to |
@@ -20,11 +25,6 @@ A complete tutorial series for learning Freqtrade quant trading from scratch —
 | Prepare for live trading | **[Lesson 22: Pre-Live Trading Checklist →](lesson-22-pre-live-checklist/)** |
 
 > 📖 **All 30 lessons are in the left sidebar**, from beginner to advanced — read in order or jump around.
-
-## 📺 Video Tutorials & Community
-
-- **Complete video tutorial playlist** [YouTube Playlist →](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
-- **Telegram discussion group** [Join here →](https://t.me/+wJtNerQIbWw1MzE1)
 
 ## Learning Path
 
