@@ -1,5 +1,7 @@
 # 第 12 课：高级策略分析
 
+> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=37t51OGab9I) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+
 **⏱ 课时**：2 小时
 **🎯 学习目标**：深入理解策略逻辑
 **📚 难度**：⭐⭐⭐ 策略优化

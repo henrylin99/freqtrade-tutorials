@@ -1,5 +1,7 @@
 # 第 7 课：多时间框架回测
 
+> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=8SUuu_YZF-Y) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+
 **⏱ 课时**：2 小时
 **🎯 学习目标**：理解时间框架对策略的影响
 **📚 难度**：⭐⭐ 回测实战

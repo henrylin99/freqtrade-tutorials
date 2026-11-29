@@ -1,5 +1,7 @@
 # 第 19 课：可视化分析工具
 
+> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=5o1pudaoL_U) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+
 **⏱ 课时**：1.5 小时
 **🎯 学习目标**：学会使用图表分析工具，通过可视化手段深入理解策略信号和市场行为
 

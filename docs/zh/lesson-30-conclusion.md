@@ -1,5 +1,7 @@
 # 第 30 课：总结与持续学习
 
+> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=hGtJct4Anpg) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+
 **⏱ 课时**：1 小时
 **🎯 学习目标**：回顾课程要点，建立长期学习和交易体系
 

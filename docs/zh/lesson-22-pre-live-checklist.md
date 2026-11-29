@@ -1,5 +1,7 @@
 # 第 22 课：实盘前检查清单
 
+> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=YF1SD7vW0b0) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+
 **⏱ 课时**：2 小时
 **🎯 学习目标**：通过系统化的检查清单，确保在进入实盘前一切准备就绪
 

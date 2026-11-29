@@ -1,5 +1,7 @@
 # 第 20 课：模拟交易验证
 
+> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=nIZeCZY8TFo) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+
 **⏱ 课时**：2 小时
 **🎯 学习目标**：通过长期 Dry-run 验证策略在实时市场中的表现，建立信心后再进入实盘
 

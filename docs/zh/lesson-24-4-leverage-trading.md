@@ -1,5 +1,7 @@
 # 第 24.4 课：杠杆交易操作详解
 
+> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=sA2zJK6EOos) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+
 **⏱ 课时**：2 小时
 **🎯 学习目标**：掌握币安杠杆交易的各种操作，学会安全地使用杠杆放大收益
 

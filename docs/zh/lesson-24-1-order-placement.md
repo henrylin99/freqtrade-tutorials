@@ -1,5 +1,7 @@
 # 第 24.1 课：实盘交易下单操作详解
 
+> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=bwsBTDysvPI) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+
 **⏱ 课时**：1.5 小时
 **🎯 学习目标**：掌握币安交易所的各种下单操作，理解不同订单类型的使用场景
 

@@ -1,5 +1,7 @@
 # 第 10 课：Freqtrade交易对选择与测试
 
+> 📺 **视频教程**：[Bilibili](https://www.bilibili.com/list/691925222) · [YouTube](https://www.youtube.com/watch?v=sdFiPUShRss) · [完整播放列表](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+
 **⏱ 课时**：1.5 小时
 **🎯 学习目标**：学会选择合适的交易对
 **📚 难度**：⭐⭐ 回测实战
