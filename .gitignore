@@ -4,3 +4,6 @@
 docs/zh/strategies/
 site/
 .wrangler/
+
+.playwright-mcp/
+.zcode/
