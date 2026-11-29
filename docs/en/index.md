@@ -21,6 +21,11 @@ A complete tutorial series for learning Freqtrade quant trading from scratch —
 
 > 📖 **All 30 lessons are in the left sidebar**, from beginner to advanced — read in order or jump around.
 
+## 📺 Video Tutorials & Community
+
+- **Complete video tutorial playlist** [YouTube Playlist →](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+- **Telegram discussion group** [Join here →](https://t.me/+wJtNerQIbWw1MzE1)
+
 ## Learning Path
 
 | Stage | Lessons | Topics |

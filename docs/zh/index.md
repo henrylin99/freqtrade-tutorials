@@ -22,6 +22,11 @@ title: 主页
 
 > 📖 **全部 30 课在左侧目录**，由浅入深，可按顺序读也可按需跳读。
 
+## 📺 视频教程与交流
+
+- **完整视频教程播放地址** [YouTube 播放列表 →](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
+- **Telegram 交流群** [点击加入 →](https://t.me/+wJtNerQIbWw1MzE1)
+
 ## 学习路径
 
 | 阶段 | 课程 | 内容 |
