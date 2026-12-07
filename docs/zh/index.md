@@ -14,10 +14,6 @@ title: 主页
 - **完整视频教程播放地址** [YouTube 播放列表 →](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
 - **Telegram 交流群** [点击加入 →](https://t.me/+wJtNerQIbWw1MzE1)
 
-## 📚 FDE 教程
-
-- **FDE 教程：本体建模与知识图谱（PDF）** [在线阅读 →](fde-tutorials/)
-
 ## 🚀 从这里开始
 
 | 我要… | 直接点这里 |
