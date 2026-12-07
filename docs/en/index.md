@@ -14,6 +14,10 @@ A complete tutorial series for learning Freqtrade quant trading from scratch —
 - **Complete video tutorial playlist** [YouTube Playlist →](https://www.youtube.com/playlist?list=PL7lr3J84R0kHbupU7auXoeQ2f9wCOECrq)
 - **Telegram discussion group** [Join here →](https://t.me/+wJtNerQIbWw1MzE1)
 
+## 📚 FDE Tutorials
+
+- **FDE Tutorials: Ontology & Knowledge Graph (PDF, Chinese)** [Read online →](fde-tutorials/)
+
 ## 🚀 Start Here
 
 | I want to… | Go to |

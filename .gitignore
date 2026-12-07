@@ -7,3 +7,4 @@ site/
 
 .playwright-mcp/
 .zcode/
+.venv/
